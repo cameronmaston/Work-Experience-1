@@ -247,6 +247,7 @@ img {
 
 .hero-inner {
   display: flex;
+  flex-direction: column-reverse;
   align-items: center;
   gap: 56px;
 }
@@ -267,7 +268,7 @@ img {
 }
 
 .hero-media {
-  width: 600px;
+  max-width: 600px;
   flex-shrink: 0;
 }
 
@@ -764,6 +765,10 @@ img {
     font-size: 30px;
   }
 
+  .nav-links {
+    display: none;
+  }
+
   .section {
     padding: 64px 0;
   }
@@ -778,8 +783,10 @@ img {
     order: 0;
   }
 
-  .card-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .playbook-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
   }
 
   .contact-layout {
@@ -808,4 +815,5 @@ img {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+
 }
